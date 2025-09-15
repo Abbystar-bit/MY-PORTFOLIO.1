@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Skills</title>
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(135deg, #f0f8ff, #ffffff);
+      margin: 0;
+      padding: 40px 20px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #2c3e50;
+      margin-bottom: 40px;
+      font-size: 2.2em;
+    }
+
+    .skills-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .skill-card {
+      background: #ffffff;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      text-align: center;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .skill-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+    }
+
+    .skill-card h2 {
+      color: #00796b;
+      font-size: 1.5em;
+      margin-bottom: 10px;
+    }
+
+    .skill-card p {
+      color: #555;
+      font-size: 1em;
+    }
+  </style>
+</head>
+<body>
+  <h1>My Skills</h1>
+  <div class="skills-container">
+    <div class="skill-card">
+      <h2>HTML</h2>
+      <p>Building the structure of web pages with semantic and clean markup.</p>
+    </div>
+
+    <div class="skill-card">
+      <h2>CSS</h2>
+      <p>Designing responsive, modern, and visually appealing layouts.</p>
+    </div>
+
+    <div class="skill-card">
+      <h2>JavaScript</h2>
+      <p>Adding interactivity, logic, and dynamic features to web applications.</p>
+    </div>
+
+    <div class="skill-card">
+      <h2>Next.js</h2>
+      <p>Creating fast, scalable, and SEO-friendly React applications with server-side rendering.</p>
+    </div>
+  </div>
+</body>
+</html>

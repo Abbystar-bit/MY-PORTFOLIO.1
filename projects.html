@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects</title>
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(135deg, #f0f8ff, #ffffff);
+      margin: 0;
+      padding: 40px 20px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #2c3e50;
+      margin-bottom: 40px;
+    }
+
+    .projects-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .project-card {
+      background: #ffffff;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .project-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+    }
+
+    h2 {
+      color: #00796b;
+      margin-bottom: 15px;
+      font-size: 1.4em;
+    }
+
+    p {
+      color: #555;
+      line-height: 1.6;
+      font-size: 1em;
+      text-align: justify;
+    }
+  </style>
+</head>
+<body>
+  <h1>Projects</h1>
+  <div class="projects-container">
+    <div class="project-card">
+      <h2>1. Personal Portfolio Website</h2>
+      <p>A responsive and modern website built with HTML, CSS, and JavaScript to showcase my skills, experience, and projects. It includes smooth animations, a clean layout, and an organized structure with sections like About Me, Contact, and Projects. This project highlights my ability to design user-friendly interfaces and structure content effectively.</p>
+    </div>
+
+    <div class="project-card">
+      <h2>2. E-commerce Demo Store</h2>
+      <p>An interactive online store developed using Next.js. It features product listings, detailed product pages, a shopping cart, and a simulated checkout process. The project demonstrates my ability to handle dynamic content, state management, and create a seamless shopping experience.</p>
+    </div>
+
+    <div class="project-card">
+      <h2>3. Weather App</h2>
+      <p>A JavaScript-based web app that integrates with a weather API to display current weather conditions and forecasts for any city. Users can search for locations and view real-time data such as temperature, humidity, and wind speed. This project reflects my skills in API integration and working with real-time data.</p>
+    </div>
+
+    <div class="project-card">
+      <h2>4. Task Manager App</h2>
+      <p>A simple but effective JavaScript application that allows users to create, edit, and delete tasks. Tasks are stored in the browser’s local storage so users can return later and see their progress. This project showcases my ability to work with data persistence and build interactive web applications.</p>
+    </div>
+  </div>
+</body>
+</html>

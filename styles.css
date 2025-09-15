@@ -1,0 +1,309 @@
+/* Reset & Body */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #1a2233;
+  color: #e2e8f0;
+}
+
+/* Top Navigation */
+.top-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #222c3a;
+  padding: 1rem 2rem;
+  border-bottom: 1px solid #334155;
+}
+.top-nav .logo {
+  font-size: 2rem;
+  width: 180%;
+  height: 700%;
+}
+.top-nav ul {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.top-nav ul li a {
+  color: #e2e8f0;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1.1rem;
+  transition: color 0.2s;
+}
+.top-nav ul li a:hover {
+  color: #38bdf8;
+}
+.top-nav .settings {
+  font-size: 1.5rem;
+}
+
+/* Main Container */
+.container {
+  display: flex;
+  gap: 2rem;
+  margin: 2rem;
+}
+
+/* Profile Card */
+.profile-card {
+  background: #222c3a;
+  border-radius: 16px;
+  padding: 2rem;
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.2);
+  flex: 2;
+  border: none;
+}
+.profile-photo {
+  width: 180px;
+  height: 180px;
+  border-radius: 12%;
+  object-fit: cover;
+  border: 3px solid #38bdf8;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+.profile-card h2 {
+  margin: 0 0 0.5rem 0;
+  font-size: 2rem;
+  color: #fff;
+}
+.username {
+  color: #38bdf8;
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+}
+.bio {
+  background: #334155;
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+.social-links a {
+  margin-right: 1rem;
+  font-size: 1.3rem;
+  color: #e2e8f0;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+.social-links a:hover {
+  color: #38bdf8;
+}
+
+/* GitHub Stats */
+.github-stats {
+  background: #222c3a;
+  border-radius: 16px;
+  padding: 2rem;
+  min-width: 250px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.2);
+  flex: 1;
+}
+.github-stats h3 {
+  margin-top: 0;
+  color: #fff;
+}
+.stats-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+.stats-row div {
+  text-align: center;
+  font-size: 1rem;
+}
+.stats-row span {
+  font-size: 1.3rem;
+  color: #38bdf8;
+  font-weight: bold;
+}
+.languages-chart h4 {
+  margin: 0.5rem 0;
+  color: #fff;
+}
+.languages-chart ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.languages-chart li {
+  margin-bottom: 0.3rem;
+  font-size: 1rem;
+}
+.lang {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 3px;
+  margin-right: 8px;
+}
+.lang.js { background: #facc15; }
+.lang.ts { background: #38bdf8; }
+.lang.astro { background: #fbbf24; }
+.lang.css { background: #818cf8; }
+.lang.php { background: #64748b; }
+
+/* Featured Projects */
+.featured-projects {
+  margin: 2rem;
+  background: #222c3a;
+  border-radius: 16px;
+  padding: 2rem;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.2);
+}
+.featured-projects h2 {
+  color: #38bdf8;
+  margin-top: 0;
+}
+.projects-grid {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+.project-card {
+  background: #334155;
+  border-radius: 12px;
+  padding: 1rem;
+  min-width: 220px;
+  flex: 1;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+.project-card h3 {
+  margin: 0 0 0.5rem 0;
+  color: #fff;
+}
+.project-card p {
+  margin: 0 0 1rem 0;
+}
+.tags span {
+  background: #38bdf8;
+  color: #222c3a;
+  border-radius: 6px;
+  padding: 0.2rem 0.7rem;
+  margin-right: 0.5rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+/* Technologies */
+.technologies {
+  margin: 2rem;
+  background: #222c3a;
+  border-radius: 16px;
+  padding: 2rem;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.2);
+}
+.technologies h2 {
+  color: #38bdf8;
+  margin-top: 0;
+}
+.tech-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+.tech-item {
+  background: #334155;
+  color: #fff;
+  border-radius: 8px;
+  padding: 0.7rem;
+  text-align: center;
+  font-weight: 500;
+  font-size: 1rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  background: #222c3a;
+  color: #e2e8f0;
+  padding: 1rem;
+  margin-top: 2rem;
+  border-radius: 0 0 16px 16px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .container {
+    flex-direction: column;
+  }
+  .github-stats {
+    margin-top: 2rem;
+  }
+  .projects-grid {
+    flex-direction: column;
+  }
+  .tech-grid {
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+  }
+}
+/* ...existing code... */
+
+/* Theme Toggle Button */
+.theme-toggle {
+  background: none;
+  border: none;
+  font-size: 1.7rem;
+  cursor: pointer;
+  margin-left: 1rem;
+  color: #e2e8f0;
+  transition: color 0.2s;
+}
+.theme-toggle:hover {
+  color: #38bdf8;
+}
+
+/* Light Theme */
+body.light-mode {
+  background: #f8fafc;
+  color: #222c3a;
+}
+body.light-mode .top-nav {
+  background: #e2e8f0;
+  border-bottom: 1px solid #cbd5e1;
+}
+body.light-mode .top-nav ul li a {
+  color: #222c3a;
+}
+body.light-mode .top-nav ul li a:hover {
+  color: #2563eb;
+}
+body.light-mode .settings,
+body.light-mode .theme-toggle {
+  color: #222c3a;
+}
+body.light-mode .profile-card,
+body.light-mode .github-stats,
+body.light-mode .featured-projects,
+body.light-mode .technologies,
+body.light-mode footer {
+  background: #e2e8f0;
+  color: #222c3a;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.05);
+}
+body.light-mode .bio {
+  background: #f1f5f9;
+}
+body.light-mode .tags span {
+  background: #2563eb;
+  color: #fff;
+}
+body.light-mode .tech-item {
+  background: #f1f5f9;
+  color: #222c3a;
+}
+body.light-mode .lang.js { background: #facc15; }
+body.light-mode .lang.ts { background: #2563eb; }
+body.light-mode .lang.astro { background: #fbbf24; }
+body.light-mode .lang.css { background: #818cf8; }
+body.light-mode .lang.php { background: #64748b; }
+
+/* ...existing code... */
