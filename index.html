@@ -11,13 +11,14 @@
   <nav class="top-nav">
     <!-- ...existing code... -->
 <div class="logo">
-  <img src="my logo 1.png" alt="Ibrahim Okudo Logo" style="height: 40px;">
+  <a href="https://github.com/Abbystar-bit?tab=repositories" target="_blank">
+    <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" alt="GitHub Logo" style="height: 40px; border-radius: 50%;">
+  </a>
 </div>
 <!-- ...existing code... -->
     <ul>
       <li><a href="index.html">Home</a></li>
       <li><a href="projects.html">Projects</a></li>
-      <li><a href="blog.html">Blog</a></li>
       <li><a href="about.html">About</a></li>
       <li><a href="contact.html">Contact</a></li>
     </ul>
@@ -26,7 +27,64 @@
   <!-- Main Profile Card -->
   <main class="container">
     <section class="profile-card">
-      <img src="photo.1.jpg" alt="Ibrahim Okudo Photo" class="profile-photo">
+<img src="photo.1.jpg" alt="Ibrahim Okudo Photo" class="profile-photo" id="profilePhoto" style="cursor:pointer;">
+
+<div id="profileModal" style="display:none; position:fixed; top:0; left:0; width:100vw; height:100vh; background:rgba(0,0,0,0.4); z-index:1000; align-items:center; justify-content:center;">
+  <div style="background:#fff; padding:24px 32px; border-radius:12px; min-width:220px; text-align:center;">
+    <h3>Profile Options</h3>
+
+    <button onclick="updateProfile()" style="margin:10px 0; padding:8px 18px;">Update Profile</button><br>
+    <button onclick="deleteProfile()" style="margin:10px 0; padding:8px 18px; background:#e74c3c; color:#fff;">Delete Profile</button><br>
+    <button onclick="closeProfileModal()" style="margin-top:10px;">Cancel</button>
+  </div>
+</div>
+
+<script>
+  // Show modal on photo click
+  document.getElementById('profilePhoto').onclick = function() {
+    document.getElementById('profileModal').style.display = 'flex';
+  };
+
+  // Close modal
+  function closeProfileModal() {
+    document.getElementById('profileModal').style.display = 'none';
+  }
+
+  // Update profile handler - open file picker
+  function updateProfile() {
+    closeProfileModal();
+    // Create a hidden file input
+    const fileInput = document.createElement('input');
+    fileInput.type = 'file';
+    fileInput.accept = 'image/*';
+    fileInput.style.display = 'none';
+    document.body.appendChild(fileInput);
+
+    fileInput.onchange = function(event) {
+      const file = event.target.files[0];
+      if (file) {
+        // Show the new image as profile photo (preview)
+        const reader = new FileReader();
+        reader.onload = function(e) {
+          document.getElementById('profilePhoto').src = e.target.result;
+        };
+        reader.readAsDataURL(file);
+      }
+      document.body.removeChild(fileInput);
+    };
+
+    fileInput.click();
+  }
+
+  // Delete profile handler
+  function deleteProfile() {
+    closeProfileModal();
+    if (confirm('Are you sure you want to delete your profile? This action cannot be undone.')) {
+      alert('Profile deleted (demo only).');
+      // Add your delete logic here
+    }
+  }
+</script>
       <div>
         <h2>Ibrahim Okudo</h2>
         <p class="username">@ibrahimokudo ⭐⭐⭐⭐⭐</p>
@@ -34,9 +92,9 @@
           I am a passionate programmer with expertise in JavaScript, HTML, CSS, Next.js, and GitHub. I create modern, responsive, and user-friendly digital solutions tailored to client needs.
         </div>
         <div class="social-links">
-          <a href="https://twitter.com/" target="_blank">🐦</a>
-          <a href="https://github.com/" target="_blank">🐙</a>
-          <a href="https://linkedin.com/" target="_blank">🔗</a>
+          <a href="https://twitter.com/" target="_blank">Twiter</a>
+          <a href="https://github.com/" target="_blank">Github</a>
+          <a href="https://linkedin.com/" target="_blank">Linkedin</a>
         </div>
       </div>
     </section>
@@ -53,11 +111,11 @@
       <div class="languages-chart">
         <h4>Most Used Languages</h4>
         <ul>
-          <li><span class="lang js"></span>JavaScript 48%</li>
-          <li><span class="lang ts"></span>TypeScript 38%</li>
-          <li><span class="lang astro"></span>Astro 6%</li>
-          <li><span class="lang css"></span>CSS 4%</li>
-          <li><span class="lang php"></span>PHP 4%</li>
+         <li><span class="lang js"></span>JavaScript 40%</li>
+         <li><span class="lang next"></span>Next.js 20%</li>
+         <li><span class="lang github"></span>GitHub 10%</li>
+         <li><span class="lang css"></span>CSS 15%</li>
+         <li><span class="lang html"></span>Others 15%</li>
         </ul>
       </div>
     </aside>
@@ -108,5 +166,29 @@
   <footer>
     <p>© 2025 Ibrahim Okudo | All Rights Reserved</p>
   </footer>
+  <!-- ...existing code... -->
+<script>
+  const toggleBtn = document.getElementById('theme-toggle');
+  const body = document.body;
+
+  // Load theme from localStorage if available
+  if (localStorage.getItem('theme') === 'light') {
+    body.classList.add('light-mode');
+    toggleBtn.textContent = '🌞';
+  }
+
+  toggleBtn.addEventListener('click', () => {
+    body.classList.toggle('light-mode');
+    if (body.classList.contains('light-mode')) {
+      toggleBtn.textContent = '🌞';
+      localStorage.setItem('theme', 'light');
+    } else {
+      toggleBtn.textContent = '🌙';
+      localStorage.setItem('theme', 'dark');
+    }
+  });
+</script>
+</body>
+</html>
 </body>
 </html>

@@ -52,7 +52,7 @@ body {
 /* Profile Card */
 .profile-card {
   background: #222c3a;
-  border-radius: 16px;
+  border-radius: 10px 60px 30px;
   padding: 2rem;
   display: flex;
   align-items: center;
@@ -144,11 +144,10 @@ body {
   margin-right: 8px;
 }
 .lang.js { background: #facc15; }
-.lang.ts { background: #38bdf8; }
-.lang.astro { background: #fbbf24; }
-.lang.css { background: #818cf8; }
-.lang.php { background: #64748b; }
-
+.lang.next { background: #38bdf8; }
+.lang.github { background: #6e5494; }
+.lang.css { background: #09e626; }
+.lang.html { background: #ff5722; }
 /* Featured Projects */
 .featured-projects {
   margin: 2rem;

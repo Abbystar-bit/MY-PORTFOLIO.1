@@ -1,0 +1,47 @@
+/* ...existing code... */
+
+body.light-mode {
+  background: #f8fafc;
+  color: #222c3a;
+}
+body.light-mode .top-nav {
+  background: #e2e8f0;
+  border-bottom: 1px solid #cbd5e1;
+}
+body.light-mode .top-nav ul li a {
+  color: #222c3a;
+}
+body.light-mode .top-nav ul li a:hover {
+  color: #2563eb;
+}
+body.light-mode .settings,
+body.light-mode .theme-toggle {
+  color: #222c3a;
+}
+body.light-mode .profile-card,
+body.light-mode .github-stats,
+body.light-mode .featured-projects,
+body.light-mode .technologies,
+body.light-mode footer {
+  background: #e2e8f0;
+  color: #93a7c2c7;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.05);
+}
+body.light-mode .bio {
+  background: #f1f5f9;
+}
+body.light-mode .tags span {
+  background: #2563eb;
+  color: #fff;
+}
+body.light-mode .tech-item {
+  background: #f1f5f9;
+  color: #95a6bd;
+}
+body.light-mode .lang.js { background: #facc15; }
+body.light-mode .lang.next { background: #2563eb; }
+body.light-mode .lang.github { background: #6e5494; }
+body.light-mode .lang.css { background: #818cf8; }
+body.light-mode .lang.html { background: #ff5722; }
+
+/* ...existing code... */
